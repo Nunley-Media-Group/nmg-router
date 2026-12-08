@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.14.3] - 2026-12-08
+
+### Fixed
+
+- The marketplace signal workflow's header no longer mentions the nmg-plugins poll that was removed (#50)
+
 ## [0.14.2] - 2026-12-08
 
 ### Added

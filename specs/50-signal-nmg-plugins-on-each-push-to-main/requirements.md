@@ -38,3 +38,4 @@
 | #50 | 2026-12-08 | Initial requirements |
 | #50 | 2026-12-08 | AC2: a missing token is a notice; nmg-plugins polls each plugin |
 | #50 | 2026-12-08 | AC2: nmg-plugins no longer polls; the notice says the release waits for the secret |
+| #50 | 2026-12-08 | Workflow header comment no longer mentions the removed poll |

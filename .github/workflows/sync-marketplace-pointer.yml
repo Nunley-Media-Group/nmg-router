@@ -1,9 +1,9 @@
 name: Sync Marketplace Pointer
 
-# Optional: tells the nmg-plugins marketplace about every push to main, so a release is recorded at once rather than
-# at nmg-plugins' next scheduled poll. nmg-plugins records a changed plugin version and pins
-# its commit (record-plugin-release.yml), which starts claude.ai's automatic sync, so a release reaches claude.ai
-# without anyone touching nmg-plugins.
+# Tells the nmg-plugins marketplace about every push to main, so a release is recorded at once. nmg-plugins has no
+# poll: without this signal a release is recorded only by a manual run of its record workflow. nmg-plugins records a
+# changed plugin version and pins its commit (record-plugin-release.yml), which starts claude.ai's automatic sync, so
+# a release reaches claude.ai without anyone touching nmg-plugins.
 
 on:
   push:
