@@ -30,7 +30,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${GH_TOKEN:-}" ]; then
-            echo "::notice::No NMG_PLUGINS_DISPATCH_TOKEN: nmg-plugins records this release on its next scheduled poll (within about 10 minutes)."
+            echo "::notice::No NMG_PLUGINS_DISPATCH_TOKEN: nmg-plugins will not record this release until the secret is set (or a manual workflow_dispatch of its record workflow)."
             exit 0
           fi
           VERSION="$(node -p 'require("./.claude-plugin/plugin.json").version')"

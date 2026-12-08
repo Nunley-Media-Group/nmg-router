@@ -17,4 +17,4 @@ Feature: Signal nmg-plugins on each push to main
   Scenario: A missing token is not an error
     Given no NMG_PLUGINS_DISPATCH_TOKEN secret
     When the sync workflow runs
-    Then it exits 0 with a notice that the scheduled poll records the release
+    Then it exits 0 with a notice that the release is not recorded until the secret is set

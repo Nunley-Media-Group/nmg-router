@@ -2,9 +2,15 @@
 
 ## [Unreleased]
 
+## [0.14.2] - 2026-12-08
+
 ### Added
 
 - Every push to `main` signals the nmg-plugins marketplace (`sync-marketplace-pointer.yml`), which records a new version so it reaches claude.ai without a manual resync (#50)
+
+### Fixed
+
+- The missing-token notice no longer promises a scheduled poll that nmg-plugins removed (#50)
 
 ## [0.14.1] - 2026-10-29
 

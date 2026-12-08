@@ -23,7 +23,7 @@
 
 **Given** no `NMG_PLUGINS_DISPATCH_TOKEN` secret
 **When** the workflow runs
-**Then** it exits 0 with a notice that nmg-plugins' scheduled poll records the release
+**Then** it exits 0 with a notice that nmg-plugins will not record the release until the secret is set
 
 ## Functional Requirements
 
@@ -37,3 +37,4 @@
 |-------|------|---------|
 | #50 | 2026-12-08 | Initial requirements |
 | #50 | 2026-12-08 | AC2: a missing token is a notice; nmg-plugins polls each plugin |
+| #50 | 2026-12-08 | AC2: nmg-plugins no longer polls; the notice says the release waits for the secret |
