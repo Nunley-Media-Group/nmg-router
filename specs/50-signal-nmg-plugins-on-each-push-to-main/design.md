@@ -11,7 +11,7 @@ A workflow on `push` to `main` (and manual dispatch) reads `.claude-plugin/plugi
 
 ## Error and State Paths
 
-- No `NMG_PLUGINS_DISPATCH_TOKEN`: the step exits 0 with a notice; nmg-plugins' scheduled poll records the release.
+- No `NMG_PLUGINS_DISPATCH_TOKEN`: the step exits 0 with a notice that nmg-plugins will not record the release until the secret is set (nmg-plugins no longer polls).
 - An unchanged version: nmg-plugins records nothing.
 
 ## Change History
